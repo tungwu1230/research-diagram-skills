@@ -6,6 +6,20 @@
 
 - [`research-diagram-prompting`](skills/research-diagram-prompting/SKILL.md) — 把方法段落或圖說（caption）轉換成圖像生成模型（Gemini / Nano Banana、gpt-image 等）可用的 prompt，透過 Plan → Style → Critique 三段式流程產出；若有可用的圖像生成工具，也能直接繪製圖片。
 
+## 安裝方式
+
+使用 [skills.sh](https://skills.sh/) 套件管理工具：
+
+```bash
+npx skills add tungwu1230/research-diagram-skills
+```
+
+加上 `-g` 可安裝為全域 skill（所有專案皆可使用），而不只是限定在目前專案：
+
+```bash
+npx skills add tungwu1230/research-diagram-skills -g
+```
+
 ## 用途
 
 研究論文投稿常需要一張「方法總覽圖」（method overview / architecture diagram），但把文字方法描述轉成清楚、風格統一的圖，通常要來回調整很多次。這個 skill 把這個過程拆成三個步驟：
